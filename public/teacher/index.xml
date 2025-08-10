@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Teacher List on </title>
+    <link>http://localhost:50166/teacher/</link>
+    <description>Recent content in Teacher List on </description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:50166/teacher/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Teacher 1 - Mr. Rajesh Patil</title>
+      <link>http://localhost:50166/teacher/teacher1/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/teacher/teacher1/</guid>
+      <description>&lt;h2 id=&#34;teacher-details&#34;&gt;Teacher Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Mr. Rajesh Patil&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Subject:&lt;/strong&gt; Mathematics&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 10 years&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Year Joined:&lt;/strong&gt; 2015&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Teacher 2 - Ms. Sneha Desai</title>
+      <link>http://localhost:50166/teacher/teacher2/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/teacher/teacher2/</guid>
+      <description>&lt;h2 id=&#34;teacher-details&#34;&gt;Teacher Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Ms. Sneha Desai&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Subject:&lt;/strong&gt; Science&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 8 years&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Year Joined:&lt;/strong&gt; 2017&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Teacher 3 - Mrs. Anita Kulkarni</title>
+      <link>http://localhost:50166/teacher/teacher3/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/teacher/teacher3/</guid>
+      <description>&lt;h2 id=&#34;teacher-details&#34;&gt;Teacher Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Mrs. Anita Kulkarni&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Subject:&lt;/strong&gt; English&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 12 years&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Year Joined:&lt;/strong&gt; 2013&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Teacher 4 - Mr. Sunil More</title>
+      <link>http://localhost:50166/teacher/teacher4/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/teacher/teacher4/</guid>
+      <description>&lt;h2 id=&#34;teacher-details&#34;&gt;Teacher Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Mr. Sunil More&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Subject:&lt;/strong&gt; History&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 9 years&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Year Joined:&lt;/strong&gt; 2016&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Teacher 5 - Ms. Priya Joshi</title>
+      <link>http://localhost:50166/teacher/teacher5/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/teacher/teacher5/</guid>
+      <description>&lt;h2 id=&#34;teacher-details&#34;&gt;Teacher Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Ms. Priya Joshi&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Subject:&lt;/strong&gt; Geography&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 7 years&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Year Joined:&lt;/strong&gt; 2018&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Teacher 6 - Mrs. Meena Shinde</title>
+      <link>http://localhost:50166/teacher/teacher6/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/teacher/teacher6/</guid>
+      <description>&lt;h2 id=&#34;teacher-details&#34;&gt;Teacher Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Mrs. Meena Shinde&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Subject:&lt;/strong&gt; Marathi&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 15 years&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Year Joined:&lt;/strong&gt; 2010&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

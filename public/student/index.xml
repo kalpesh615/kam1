@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Student List on </title>
+    <link>http://localhost:50166/student/</link>
+    <description>Recent content in Student List on </description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:50166/student/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Student 1 - Anjali Patil</title>
+      <link>http://localhost:50166/student/student1/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/student/student1/</guid>
+      <description>&lt;h2 id=&#34;student-details&#34;&gt;Student Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Anjali Patil&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Class:&lt;/strong&gt; 10th&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Age:&lt;/strong&gt; 15&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Admission Year:&lt;/strong&gt; 2023&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Student 10 - Nisha Rane</title>
+      <link>http://localhost:50166/student/student10/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/student/student10/</guid>
+      <description>&lt;h2 id=&#34;student-details&#34;&gt;Student Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Nisha Rane&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Class:&lt;/strong&gt; 5th&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Age:&lt;/strong&gt; 10&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Admission Year:&lt;/strong&gt; 2018&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Student 2 - Sneha Kulkarni</title>
+      <link>http://localhost:50166/student/student2/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/student/student2/</guid>
+      <description>&lt;h2 id=&#34;student-details&#34;&gt;Student Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Sneha Kulkarni&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Class:&lt;/strong&gt; 9th&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Age:&lt;/strong&gt; 14&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Admission Year:&lt;/strong&gt; 2022&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Student 3 - Priya Deshmukh</title>
+      <link>http://localhost:50166/student/student3/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/student/student3/</guid>
+      <description>&lt;h2 id=&#34;student-details&#34;&gt;Student Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Priya Deshmukh&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Class:&lt;/strong&gt; 8th&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Age:&lt;/strong&gt; 13&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Admission Year:&lt;/strong&gt; 2021&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Student 4 - Rutuja More</title>
+      <link>http://localhost:50166/student/student4/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/student/student4/</guid>
+      <description>&lt;h2 id=&#34;student-details&#34;&gt;Student Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Rutuja More&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Class:&lt;/strong&gt; 7th&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Age:&lt;/strong&gt; 12&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Admission Year:&lt;/strong&gt; 2020&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Student 5 - Pooja Jadhav</title>
+      <link>http://localhost:50166/student/student5/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/student/student5/</guid>
+      <description>&lt;h2 id=&#34;student-details&#34;&gt;Student Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Pooja Jadhav&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Class:&lt;/strong&gt; 10th&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Age:&lt;/strong&gt; 15&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Admission Year:&lt;/strong&gt; 2023&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Student 6 - Kavya Shinde</title>
+      <link>http://localhost:50166/student/student6/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/student/student6/</guid>
+      <description>&lt;h2 id=&#34;student-details&#34;&gt;Student Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Kavya Shinde&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Class:&lt;/strong&gt; 9th&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Age:&lt;/strong&gt; 14&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Admission Year:&lt;/strong&gt; 2022&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Student 7 - Meera Patil</title>
+      <link>http://localhost:50166/student/student7/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/student/student7/</guid>
+      <description>&lt;h2 id=&#34;student-details&#34;&gt;Student Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Meera Patil&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Class:&lt;/strong&gt; 8th&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Age:&lt;/strong&gt; 13&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Admission Year:&lt;/strong&gt; 2021&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Student 8 - Sakshi Kadam</title>
+      <link>http://localhost:50166/student/student8/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/student/student8/</guid>
+      <description>&lt;h2 id=&#34;student-details&#34;&gt;Student Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Sakshi Kadam&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Class:&lt;/strong&gt; 7th&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Age:&lt;/strong&gt; 12&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Admission Year:&lt;/strong&gt; 2020&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Student 9 - Shruti Pawar</title>
+      <link>http://localhost:50166/student/student9/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:50166/student/student9/</guid>
+      <description>&lt;h2 id=&#34;student-details&#34;&gt;Student Details&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Name:&lt;/strong&gt; Shruti Pawar&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Class:&lt;/strong&gt; 6th&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Age:&lt;/strong&gt; 11&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Admission Year:&lt;/strong&gt; 2019&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>
